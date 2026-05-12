@@ -37,7 +37,7 @@ public class TC_003_Login extends BaseClass{
 		
 		//Thread.sleep(3000);
 		lp.clickLogout();
-		System.out.println("Website - logout successfully");
+		System.out.println("Website - logout is successfully");
 		
 		//full screenshot (login page)
 		fullScreenshot();
