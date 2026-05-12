@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MySuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="ChromeTest(failed)">
+    <parameter name="Browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="Sanity"/>
+        <exclude name="Functional"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Testcases.TC_004_Login_DDT">
+        <methods>
+          <include name="verifyLogin_DDT" invocation-numbers="0 1 3"/>
+          <include name="tearUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- Testcases.TC_004_Login_DDT -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+</suite> <!-- Failed suite [MySuite] -->
